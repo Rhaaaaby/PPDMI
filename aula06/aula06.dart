@@ -1,5 +1,3 @@
-import 'dart:io';
-
 // Definindo a classe Livro
 class Livro {
   final String titulo;
